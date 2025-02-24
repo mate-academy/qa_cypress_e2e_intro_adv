@@ -13,7 +13,7 @@
 
 ## Task
 
-App for testing: `https://react-redux.realworld.io`
+App for testing: `https://conduit.mate.academy/`
 
 **Your task** is to automate the next flow:
 
