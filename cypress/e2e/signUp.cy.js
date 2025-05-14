@@ -10,6 +10,7 @@ describe('Sign Up page', () => {
     cy.getByPlaceholder('Email').type(email);
     cy.getByPlaceholder('Password').type(password);
     cy.contains('[type="submit"]', 'Sign up').click();
+
     cy.get('nav').should('contain', username.toLowerCase());
   });
 });

@@ -1,6 +1,6 @@
 import { faker } from '@faker-js/faker';
 
-function generateUser() {
+export function generateUser() {
   const randomNumber = Math.random().toString().slice(2, 6);
   const username = faker.internet.userName() + '_' + randomNumber;
   const email = `${username}@mail.com`;
@@ -8,5 +8,3 @@ function generateUser() {
 
   return { email, password, username };
 }
-
-module.exports = { generateUser };
