@@ -23,7 +23,9 @@ describe('Sign Up page', () => {
       .type(user.password);
 
     // Submit the form
-    cy.intercept('POST', '**/users').as('signupRequest');
+    cy.intercept('POST', 'https://conduit.productionready.io/api/users').as(
+      'signupRequest'
+    );
     cy.get('button[type="submit"]').should('be.enabled').click();
     cy.wait('@signupRequest').then((interception) => {
       // eslint-disable-next-line no-unused-expressions
@@ -48,7 +50,7 @@ describe('Sign Up page', () => {
     // Optionally, verify user registration via API
     cy.request({
       method: 'POST',
-      url: '**/api/users',
+      url: 'https://conduit.productionready.io/api/users',
       headers: { 'Content-Type': 'application/json' },
       body: {
         user: {
