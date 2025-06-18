@@ -23,7 +23,7 @@ describe('Sign Up page', () => {
 
     cy.get(':nth-child(4) > .nav-link').should(
       'have.text',
-      generated.name.toLocaleLowerCase()
+      generated.name.toLowerCase()
     );
   });
 });
