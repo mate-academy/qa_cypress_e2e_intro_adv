@@ -1,4 +1,4 @@
-import { generateUser } from '../support/generate';
+import { generateUser } from '../support/generate.js';
 
 describe('Sign Up page', () => {
   it('should provide an ability to register a new account', () => {
